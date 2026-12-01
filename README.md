@@ -1,8 +1,13 @@
-# OurVisionAndPerceptionProject
-The aim of our project was to try several model for the generation of painting with Gans then making a comparative analysis between them.
-We compared the base  model of Dc Gan, with some variants like LSGan and Relativistic Gan also changing optimizers and performing different transformations on dataset.
-then we implemented a model of Wgan and improved Wgan, 
-finally we implemented a cycle gan.
+# VisionAndPerceptionProject
 
-In the code for brevity we show only few of the trials, if you are interested in more generated images can be found at the following link
-https://drive.google.com/drive/u/1/folders/1-I1NpK4WfJ8HJ8r8az9PCEYIvp4RK_sh
+The aim of this project was to experiment with different Generative Adversarial Network (GAN) models for painting generation and compare their results.
+
+We compared the original DCGAN model with several variants, including LSGAN and Relativistic GAN, experimenting with different optimizers and dataset transformations. We then implemented WGAN, Improved WGAN, and finally CycleGAN.
+
+For brevity, only a selection of our experiments is included in the notebooks.
+
+## How to run the notebooks
+
+**Important:** GitHub may not correctly display some of the notebooks due to compatibility issues. To run them, download the `.ipynb` files from this repository and upload them to [Google Colab](https://colab.research.google.com/).
+
+
